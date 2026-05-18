@@ -1,0 +1,15 @@
+{
+  "news": [
+    { "title": "AI Workflow Trends", "priority": "High" },
+    { "title": "Supply Chain Tech Update", "priority": "Medium" }
+  ],
+  "learning": [
+    { "topic": "n8n Basics", "priority": "High" }
+  ],
+  "watchlist": [
+    { "title": "Watch 'Hidden Figures'", "priority": "Medium" }
+  ],
+  "tasks": [
+    { "task": "Create API Integration Plan", "status": "In Progress" }
+  ]
+}
